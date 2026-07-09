@@ -60,7 +60,6 @@ Or explore our repositories below.
 | **AppClaw** | AI-powered mobile automation framework |
 | **Appium MCP** | Model Context Protocol server for Appium |
 | **JavaScript SDK** | Build custom mobile agents |
-| **Python SDK** | Python bindings for AppClaw |
 | **Examples** | Ready-to-run projects and demos |
 | **Documentation** | Guides, tutorials and API reference |
 
