@@ -49,46 +49,6 @@ Whether you're building autonomous QA agents, mobile copilots, or intelligent wo
 npx @appclawhq/appclaw@latest
 ```
 
-Or explore our repositories below.
-
----
-
-# Projects
-
-| Project | Description |
-|---------|-------------|
-| **AppClaw** | AI-powered mobile automation framework |
-| **Appium MCP** | Model Context Protocol server for Appium |
-| **JavaScript SDK** | Build custom mobile agents |
-| **Examples** | Ready-to-run projects and demos |
-| **Documentation** | Guides, tutorials and API reference |
-
----
-
-# Built For
-
-- AI Agents
-- Mobile QA
-- App Testing
-- Autonomous Workflows
-- Mobile Development
-- Research
-- CI/CD Automation
-
----
-
-# Community
-
-We're building the future of AI-powered mobile automation in the open.
-
-⭐ Star our repositories
-
-🐛 Report bugs
-
-💡 Share ideas
-
-🚀 Contribute features
-
 ---
 
 # Philosophy
